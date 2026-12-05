@@ -60,11 +60,14 @@
 
 | پروژه | توضیح |
 |---|---|
-| [Traceo](https://github.com/HASSANTECHNO/Traceo) | شروع گفتگو در پیام‌رسان‌های مختلف با شماره تلفن، بدون ذخیره مخاطب |
-| [KurdTube](https://github.com/HASSANTECHNO/KurdTube) | پروژه‌ای با تمرکز بر محتوای ویدیویی کردی |
-| [WhatsAppDirect](https://github.com/HASSANTECHNO/WhatsAppDirect) | باز کردن گفتگوی واتساپ با شماره و پیام دلخواه |
-| [my-canvas-spotify](https://github.com/HASSANTECHNO/my-canvas-spotify) | پروژه مرتبط با قابلیت Canvas در Spotify |
-| [SegaSimulator](https://github.com/HASSANTECHNO/SegaSimulator) | شبیه‌ساز کنسول سگا برای اندروید |
+| [SegaSimulator](https://github.com/HassanTechno/SegaSimulator) | شبیه‌ساز کنسول‌های سگا برای اندروید — Kotlin/Compose، هسته Genesis Plus GX و نت‌پلی LAN |
+| [Traceo](https://github.com/HassanTechno/Traceo) | شروع گفتگو در واتساپ، تلگرام و پیام‌رسان‌های دیگر، بدون ذخیره‌کردن شماره مخاطب |
+| [WhatsAppDirect](https://github.com/HassanTechno/WhatsAppDirect) | ساخت لینک و ارسال پیام واتساپ با شماره و متن دلخواه، بدون ذخیره مخاطب |
+
+### در حال توسعه (خصوصی)
+
+- **KurdTube** — پخش و مدیریت محتوای ویدیویی و صوتی در اندروید (Kotlin · Compose)
+- **my-canvas-spotify** — API دریافت اطلاعات Canvas ترک‌های Spotify (Node.js · Express)
 
 ## آمار GitHub
 
